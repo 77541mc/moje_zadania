@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV — dr n. med. Marek Ixiński</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header id="gora" class="cv-header">
+        <div class="header-inner">
+            <div class="header-top">
+                <div class="header-title-row">
+                    <h1>dr n. med. Marek Ixiński</h1>
+                    <button id="theme-toggle" class="theme-btn" type="button" aria-pressed="false">
+                        &#127769; Tryb ciemny
+                    </button>
+                </div>
+                <p class="badges" aria-label="Specjalizacje i stopień naukowy">
+                    <mark>Specjalista endokrynologii</mark>
+                    <mark>Specjalista medycyny nuklearnej</mark>
+                    <mark>PhD (Pekin)</mark>
+                </p>
+            </div>
+
+            <address class="contact-bar">
+                <a href="mailto:dr.ixinski@medycyna-example.pl">&#9993; dr.ixinski@medycyna-example.pl</a>
+                <a href="tel:+48501987654">&#9742; +48 501 987 654</a>
+                <a href="https://orcid.org/0000-0002-1825-0097" target="_blank" rel="noopener noreferrer">&#127760; ORCID</a>
+                <a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener noreferrer">&#128218; PubMed</a>
+            </address>
+
+            <p class="lead">
+                Lekarz klinicysta, badacz i pasjonat trudnych przypadków diagnostycznych.
+                Od kilkunastu lat łączę endokrynologię kliniczną z nowoczesną diagnostyką obrazową
+                i terapią radioizotopową. Doświadczenie zdobyte podczas doktoratu w Chinach oraz staży
+                w ośrodkach europejskich i amerykańskich przekładam na codzienną pracę z pacjentem —
+                łącząc twarde dane z medycyny opartej na faktach (EBM) z uważną rozmową.
+            </p>
+
+            <blockquote class="motto">
+                <em>„Dobry endokrynolog to po trochu detektyw: szuka drobnych wskazówek w hormonach,
+                zanim układ zacznie głośno wołać o pomoc.”</em>
+            </blockquote>
+        </div>
+    </header>
+
+    <nav class="cv-nav" aria-label="Spis treści CV">
+        <ul id="nav-list" class="nav-list">
+            <li><a href="#osiagniecia">Publikacje</a></li>
+            <li><a href="#po-godzinach">Po godzinach</a></li>
+        </ul>
+    </nav>
+
+    <main class="cv-grid">
+        <div class="main-column">
+            <!-- Komunikat stanu (ładowanie / błąd) -->
+            <div id="status" class="status-box" role="status" aria-live="polite">
+                Ładowanie danych CV z pliku <code>cv.json</code>...
+            </div>
+
+            <!-- Kontener na dynamicznie generowane sekcje z cv.json -->
+            <div id="content"></div>
+        </div>
+
+        <div class="side-column">
+            <section id="osiagniecia">
+                <div class="toggle-header">
+                    <h2>Publikacje i wyróżnienia</h2>
+                    <button id="toggle" class="toggle-btn" type="button" aria-expanded="false" aria-controls="details">
+                        Pokaż szczegóły
+                    </button>
+                </div>
+
+                <section id="details" class="details-panel" hidden>
+                    <ul class="styled-list">
+                        <li><strong>Nagroda Młodego Badacza PTE (2021)</strong> za cykl publikacji dotyczących nowoczesnej diagnostyki guzków tarczycy.</li>
+                        <li><strong>Wyróżnienie „Lekarz z Pasją” (2023)</strong> przyznane w plebiscycie pacjentów za zrozumiałe tłumaczenie zawiłości medycznych.</li>
+                        <li><strong>Stypendium Chinese Government Scholarship (2016–2020)</strong> za wybitne osiągnięcia badawcze w trakcie studiów doktoranckich w Pekinie.</li>
+                        <li>Autor i współautor ponad 25 artykułów w recenzowanych czasopismach międzynarodowych (m.in. <em>European Journal of Endocrinology</em>, <em>Thyroid</em>).</li>
+                        <li>Prelegent cyklu wykładów otwartych <em>„Bez paniki, to tylko hormony”</em> popularyzujących wiedzę medyczną i obalających internetowe mity zdrowotne.</li>
+                    </ul>
+                </section>
+            </section>
+
+            <aside id="po-godzinach" class="card-accent">
+                <details open>
+                    <summary>Po godzinach — zainteresowania</summary>
+                    <p class="hobby-intro">Kiedy zdejmuję fartuch, najchętniej zamieniam salę konferencyjną na otwartą przestrzeń:</p>
+                    <ul class="styled-list">
+                        <li><strong>Żeglarstwo morskie:</strong> Patent jachtowego sternika morskiego — rejsy po Bałtyku i Morzu Północnym uczą spokoju, planowania i pokory wobec natury.</li>
+                        <li><strong>Fotografia analogowa:</strong> Kolekcjonuję stare obiektywy i wywołuję czarno-białe klisze w domowej ciemni; to doskonały trening cierpliwości.</li>
+                        <li><strong>Narciarstwo skiturowe:</strong> Zimowe wyprawy w Tatry i Alpy, przy okazji których nie potrafię przestać myśleć o fizjologii adaptacji organizmu do wysokości.</li>
+                        <li><strong>Kultura i kuchnia Azji Wschodniej:</strong> Pamiątka po czterech latach w Pekinie — parzenie herbaty w stylu <em>gongfu cha</em> i własnoręczne lepienie pierożków <em>jiaozi</em>.</li>
+                    </ul>
+                </details>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="cv-footer">
+        <p><a class="back-to-top" href="#gora">&uarr; Powrót na górę strony</a></p>
+        <p class="rodo"><small>Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji.</small></p>
+    </footer>
+</body>
+</html>

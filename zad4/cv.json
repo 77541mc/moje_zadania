@@ -1,0 +1,56 @@
+{
+  "sections": [
+    {
+      "id": "doswiadczenie",
+      "title": "Doświadczenie zawodowe",
+      "items": [
+        "2021 – obecnie | Zastępca Kierownika Kliniki — Klinika Endokrynologii i Medycyny Nuklearnej, Uniwersyteckie Centrum Kliniczne: kierowanie pododdziałem terapii radioizotopowej (131I), prowadzenie konsyliów interdyscyplinarnych dla pacjentów z guzami neuroendokrynnymi (NET), nadzór nad badaniami klinicznymi III fazy.",
+        "2017 – 2021 | Starszy asystent — Zakład Medycyny Nuklearnej i Poradnia Endokrynologiczna: opisywanie badań scyntygraficznych, SPECT/CT i PET/CT, diagnostyka USG szyi, biopsje celowane BACC oraz konsultacje trudnych przypadków.",
+        "2012 – 2017 | Lekarz rezydent — Oddział Endokrynologii i Chorób Wewnętrznych, Wojewódzki Szpital Specjalistyczny: diagnostyka i leczenie chorób tarczycy, przytarczyc, nadnerczy i powikłań metabolicznych, dyżury szpitalne."
+      ]
+    },
+    {
+      "id": "wyksztalcenie",
+      "title": "Ukończone szkoły, specjalizacje i doktorat",
+      "items": [
+        "2019 – 2022 | Specjalizacja II: Medycyna nuklearna — Centrum Medyczne Kształcenia Podyplomowego (PES zdany z najwyższym wynikiem w sesji wiosennej).",
+        "2016 – 2020 | Doktorat (PhD / dr n. med.) — Peking Union Medical College (PUMC) / Chinese Academy of Medical Sciences, Pekin (Chiny): rozprawa z wyróżnieniem nt. markerów molekularnych i obrazowania hybrydowego w zróżnicowanym raku tarczycy.",
+        "2012 – 2017 | Specjalizacja I: Endokrynologia — szkolenie specjalizacyjne ukończone w trybie rezydenckim.",
+        "2005 – 2011 | Studia wyższe — kierunek lekarski, Gdański Uniwersytet Medyczny (dyplom z wyróżnieniem, przewodniczący SKN Endokrynologii).",
+        "2002 – 2005 | III Liceum Ogólnokształcące im. Marynarki Wojennej RP w Gdyni — profil biologiczno-chemiczny, laureat Olimpiady Biologicznej."
+      ]
+    },
+    {
+      "id": "staze",
+      "title": "Staże zagraniczne (kliniczne i badawcze)",
+      "items": [
+        "2024 — Zurych (Szwajcaria), Universitätsspital Zürich: miesięczny staż kliniczny w zakresie zaawansowanej teranostyki i obrazowania PET/CT w guzach NET.",
+        "2022 — Boston (USA), Massachusetts General Hospital (Harvard Medical School): dwumiesięczne stypendium badawczo-kliniczne w Neuroendocrine Unit.",
+        "2019 — Monachium (Niemcy), Klinikum der Universität München (LMU): staż kliniczny w zespole endokrynologii onkologicznej i terapii izotopowej.",
+        "2017 – 2018 — Pekin (Chiny), Peking Union Medical College Hospital: półroczny staż badawczo-kliniczny w trakcie przewodu doktorskiego.",
+        "2015 — Londyn (Wielka Brytania), St Bartholomew’s Hospital: staż obserwacyjny na oddziale endokrynologii klinicznej."
+      ]
+    },
+    {
+      "id": "szkolenia",
+      "title": "Wybrane szkolenia i sympozja zagraniczne",
+      "items": [
+        "2025 — Kopenhaga (Dania): European Congress of Endocrinology (ECE) — wykład zaproszony o nowoczesnych strategiach w leczeniu akromegalii i guzów przysadki.",
+        "2024 — Boston (USA): ENDO Annual Meeting (Endocrine Society) — warsztaty diagnostyki genetycznej zespołów MEN.",
+        "2023 — Wiedeń (Austria): Annual Congress of the European Association of Nuclear Medicine (EANM) — sesja plakatowa i kurs dozymetrii.",
+        "2022 — Tokio (Japonia): International Thyroid Congress — prezentacja wyników badań nad aktywnym nadzorem mikroraków tarczycy.",
+        "2018 — Lyon (Francja): European Society of Endocrinology Clinical Update — kurs podyplomowy z neuroendokrynologii."
+      ]
+    },
+    {
+      "id": "umiejetnosci",
+      "title": "Umiejętności, przynależność i języki",
+      "items": [
+        "Diagnostyka i procedury zabiegowe: USG tarczycy i przytarczyc, biopsja celowana BACC, scyntygrafia, ocena badań SPECT/CT i PET/CT, kwalifikacja do terapii 131I.",
+        "Badania kliniczne: certyfikat Good Clinical Practice (GCP), doświadczenie w roli głównego badacza (Principal Investigator).",
+        "Towarzystwa naukowe: Polskie Towarzystwo Endokrynologiczne (PTE), Polskie Towarzystwo Medycyny Nuklearnej (PTMN), ESE, EANM.",
+        "Języki obce: angielski medyczny i naukowy (C1), niemiecki (B2), chiński mandaryński (B1), francuski (A2)."
+      ]
+    }
+  ]
+}
